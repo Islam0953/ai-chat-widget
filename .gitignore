@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.db
+.env
+server/public/widget.js
+server/data/
+*.log
+.DS_Store
